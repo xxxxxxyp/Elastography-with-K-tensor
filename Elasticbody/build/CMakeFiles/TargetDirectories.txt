@@ -1,3 +1,0 @@
-/home/xyc/code/C++Code/Elasticbody/build/CMakeFiles/elastic_body_module.dir
-/home/xyc/code/C++Code/Elasticbody/build/CMakeFiles/edit_cache.dir
-/home/xyc/code/C++Code/Elasticbody/build/CMakeFiles/rebuild_cache.dir
