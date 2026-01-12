@@ -1,0 +1,8 @@
+# 忽略编译生成的 build 文件夹
+Elasticbody/build/
+# 可选：忽略其他编译临时文件
+*.o
+*.so
+*.dll
+CMakeCache.txt
+CMakeFiles/
